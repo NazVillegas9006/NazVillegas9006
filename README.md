@@ -2,8 +2,8 @@
 
 **Estudiante de Ingeniería en Tecnologías de Información (UTN, Costa Rica)** · Enfocada en **Ingeniería de Datos, Desarrollo Backend, Auditoría y Riesgo de TI y DevOps** · Disponible para trabajo remoto.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-PERFIL-AQUI)
-[![Email](https://img.shields.io/badge/Email-Contactar-1B365D?style=flat-square&logo=gmail&logoColor=white)](mailto:TU-CORREO-AQUI)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nazareth-villegas-villalobos-9612433b5/)
+[![Email](https://img.shields.io/badge/Email-Contactar-1B365D?style=flat-square&logo=gmail&logoColor=white)](mailto:nazvillegas@gmail.com)
 [![Ubicación](https://img.shields.io/badge/Ubicación-Costa%20Rica%20(Remoto)-2E7D32?style=flat-square)](#)
 
 ---
@@ -27,7 +27,7 @@
 | **Auditoría y Análisis de Vulnerabilidades OWASP** | Laboratorio técnico de seguridad web sobre el estándar OWASP Top 10 (2021): identificación, análisis de causa raíz y documentación de mitigaciones para IDOR, SQL Injection, XSS almacenado, hash inseguro, carga de archivos sin restricción y fallas de configuración/bitácora. | `PHP 8` `MySQL` `OWASP Top 10` `HTML5` `CSS3` `JavaScript` |
 | **Automatización de Inventario de Red** | Automatización de la recolección de inventario de dispositivos de red en un entorno de laboratorio virtualizado. | `Python` `Netmiko` `MikroTik` |
 
-> *Tip: Reemplaza cada nombre de proyecto por un enlace `[Nombre del Proyecto](https://github.com/NazVillegas9006/nombre-repo)` una vez que cada repositorio esté limpio y público.*
+
 
 ---
 
